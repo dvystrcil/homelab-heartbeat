@@ -1,6 +1,6 @@
 {
-  "stamped_at": "2026-12-08T08:00:01Z",
+  "stamped_at": "2026-12-08T09:00:00Z",
   "source": "canary",
-  "run_id": "205242",
+  "run_id": "205283",
   "note": "Stamped hourly by the alerting-canary n8n workflow. If stamped_at goes stale, n8n stopped executing $env-reading workflows. See dvystrcil/homelab#431 and dvystrcil/homelab-heartbeat."
 }
