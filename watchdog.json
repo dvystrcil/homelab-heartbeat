@@ -1,7 +1,7 @@
 {
-  "stamped_at": "2026-12-19T18:47:49Z",
+  "stamped_at": "2026-12-19T19:07:49Z",
   "source": "alertmanager-watchdog",
-  "run_id": "216082",
+  "run_id": "216092",
   "alert_status": "firing",
   "receiver": "monitoring/discord/watchdog-deadman",
   "alert_count": 1,
